@@ -1,0 +1,25 @@
+# clone-tabnews-ia
+
+Clone do [TabNews](https://www.tabnews.com.br) feito para o [curso.dev](https://curso.dev), construído com ajuda de agentes de IA.
+
+O TabNews é uma comunidade brasileira de conteúdo sobre programação e tecnologia, parecida com o Hacker News: as pessoas publicam textos e comentam. O curso.dev ensina a montar esse projeto do zero, um passo de cada vez.
+
+## Stack e estrutura
+
+- Next.js com **App Router**: as rotas ficam em `app/`, e `app/layout.js` é o layout raiz.
+- JavaScript (sem TypeScript) e React.
+- Estilos globais em `app/globals.css`, importado no `app/layout.js`.
+
+## Convenções
+
+- Prefira a solução mais simples, com o mínimo de código necessário, seguindo as convenções atuais do Next.js.
+- Componentes declarados com `export default function`.
+- Código com 2 espaços de indentação, aspas duplas e ponto e vírgula.
+- Dependências com versão exata no `package.json` (`npm install --save-exact`).
+- Textos da interface, documentação e mensagens de commit em português do Brasil.
+
+## Comandos
+
+- `npm run dev`: servidor de desenvolvimento em http://localhost:3000
+- `npm run build`: build de produção
+- `npm run start`: roda o build de produção
