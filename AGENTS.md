@@ -23,3 +23,6 @@ O TabNews é uma comunidade brasileira de conteúdo sobre programação e tecnol
 - `npm run dev`: servidor de desenvolvimento em http://localhost:3000
 - `npm run build`: build de produção
 - `npm run start`: roda o build de produção
+- `npm run lint`: verifica o código com o ESLint
+- `npm run format`: formata os arquivos com o Prettier
+- `npm run format:check`: verifica se os arquivos estão formatados
