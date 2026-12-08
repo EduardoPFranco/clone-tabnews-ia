@@ -26,6 +26,7 @@ O TabNews é uma comunidade brasileira de conteúdo sobre programação e tecnol
 - `npm run lint`: verifica o código com o ESLint
 - `npm run format`: formata os arquivos com o Prettier
 - `npm run format:check`: verifica se os arquivos estão formatados
+- `npm test`: faz o build e roda os testes do Vitest (em `tests/`) contra o servidor de produção na porta 3001
 
 ## Hook de pre-commit
 
