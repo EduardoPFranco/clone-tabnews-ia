@@ -26,3 +26,7 @@ O TabNews é uma comunidade brasileira de conteúdo sobre programação e tecnol
 - `npm run lint`: verifica o código com o ESLint
 - `npm run format`: formata os arquivos com o Prettier
 - `npm run format:check`: verifica se os arquivos estão formatados
+
+## Hook de pre-commit
+
+O Husky roda o lint-staged antes de cada commit. Ele verifica só os arquivos em stage: o ESLint (sem aceitar avisos) e o `prettier --check`. Se algo falhar, o commit é bloqueado; rode `npm run format` ou corrija o lint e tente de novo.
