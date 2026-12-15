@@ -1,4 +1,5 @@
 import { spawn } from "node:child_process";
+import { existsSync } from "node:fs";
 
 const port = 3001;
 
@@ -16,6 +17,10 @@ async function waitForServer(url) {
 }
 
 export default async function setup({ provide }) {
+  if (existsSync(".env.development")) {
+    process.loadEnvFile(".env.development");
+  }
+
   const server = spawn(
     process.execPath,
     ["node_modules/next/dist/bin/next", "start", "--port", String(port)],
