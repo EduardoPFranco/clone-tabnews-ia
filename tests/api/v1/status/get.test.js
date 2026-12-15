@@ -12,3 +12,7 @@ test("GET /api/v1/status retorna 200 e o status do banco", async () => {
   expect(body.dependencies.database.max_connections).toBe(100);
   expect(body.dependencies.database.opened_connections).toBe(1);
 });
+
+test("GET /api/v1/status responde", async () => {
+  await fetch(`${inject("baseUrl")}/api/v1/status`);
+});
